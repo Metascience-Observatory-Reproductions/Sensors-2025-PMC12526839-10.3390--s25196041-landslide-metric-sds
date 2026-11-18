@@ -21,6 +21,10 @@ Mixing and Inverted Transformer for GNSS-Based Landslide Displacement Prediction
 25(19), 6041. [doi:10.3390/s25196041](https://doi.org/10.3390/s25196041) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC12526839).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 Appendix A, Table A1, "Statistical metrics of PDM-iTransformer under different input sequence
@@ -227,7 +231,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Funding). "This research was funded by the Scientific Research Program of China Railway Construction Corporation Limited (No. 2024-B19), the National Key Research and Development Project of China (No. 2021YFB3901203), the China Postdoctoral Science Foundation (No. 2025M770247), the Postdoctoral Research Project for China Railway Siyuan Survey and Design Group Co., Ltd. (No. KY2024074S)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
